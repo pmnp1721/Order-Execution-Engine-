@@ -246,11 +246,7 @@ EXPOSE 3000
 CMD ["node", "dist/index.js"]
 ```
 
-### Free Hosting Options
 
-1. **Railway**: Connect GitHub repo, add PostgreSQL and Redis services
-2. **Render**: Connect repo, add PostgreSQL and Redis databases
-3. **Fly.io**: Deploy with `flyctl launch`
 
 ### Environment Variables for Production
 Ensure all environment variables are set in your hosting platform's configuration.
@@ -314,7 +310,7 @@ MIT
 
 ## 🎥 Demo Video
 
-[Link to YouTube video showing:
+https://www.youtube.com/watch?v=v8Li6aIfkMc
 - Order submission
 - WebSocket status updates
 - Multiple concurrent orders
@@ -322,9 +318,9 @@ MIT
 
 ## 🔗 Links
 
-- **GitHub Repository**: [Your repo URL]
-- **API Documentation**: [API docs URL if available]
-- **Live Demo**: [Deployed URL]
+- **GitHub Repository**: https://github.com/pmnp1721/Order-Execution-Engine-
+
+
 
 ---
 
